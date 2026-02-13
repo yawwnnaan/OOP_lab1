@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace lab1_OOP
+namespace Lab1_OOP
 {
     public class Workout
     {
@@ -97,6 +97,12 @@ namespace lab1_OOP
 
             _durationMinutes = durationMinutes;
             CalculateCalories(out _);
+        }
+        public void SetData(DateTime date, string type, int duration)
+        {
+            this.Date = date;
+            this.Type = type;
+            this.DurationMinutes = duration;
         }
     }
 }
